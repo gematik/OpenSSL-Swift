@@ -42,8 +42,8 @@ let package = Package(
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
         .binaryTarget(
             name: "OpenSSL",
-            url: "https://github.com/gematik/OpenSSL-Swift/releases/download/4.6.2/OpenSSL.xcframework.zip",
-            checksum: "348bf48e8a235478b464c37f71befa455df46e2daadddfb4269912ac323e67ed"
+            url: "https://github.com/gematik/OpenSSL-Swift/releases/download/4.7.0/OpenSSL.xcframework.zip",
+            checksum: "673ae458badc0e27a5bfd7b1c074a7a3eb580bcb1ecd49accd8818d020293902"
         )
     ]
 )
